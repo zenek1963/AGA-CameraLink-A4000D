@@ -1,0 +1,2 @@
+(version 1)
+(rule "BGA escape at U3" (condition "A.intersectsArea('U3_ESCAPE') || B.intersectsArea('U3_ESCAPE')")(constraint clearance (min 0.10mm)))
