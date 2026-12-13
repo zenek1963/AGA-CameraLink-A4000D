@@ -1,0 +1,16 @@
+J3 / Pi pin,Raspberry Pi CAMERA,E01 signal,TC358748 ball or circuit
+1,GND,GND,
+2,DN0,CAM_D0_N,J10
+3,DP0,CAM_D0_P,J9
+4,GND,GND,
+5,DN1,NC,
+6,DP1,NC,
+7,GND,GND,
+8,CN,CAM_CLK_N,F10
+9,CP,CAM_CLK_P,F9
+10,GND,GND,
+11,CAM_IO0,NC,
+12,CAM_IO1,NC,
+13,SCL,NC,
+14,SDA,NC,
+15,PI_3V3,PI_3V3_SENSE,R15 -> Q1 gate; presence sense only
