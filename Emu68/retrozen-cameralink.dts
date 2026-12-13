@@ -1,0 +1,22 @@
+/dts-v1/;
+/plugin/;
+
+/* Apply after the upstream Emu68 unicam overlay. The receiver resource at
+ * c87a8482 runs its CSI capture for this self-configuring source without
+ * issuing either C790 I2C or Framethrower RGA commands. Type 2 is private
+ * to this prototype, not an upstream-assigned identifier. */
+ / {
+    compatible = "brcm,bcm2837";
+    fragment@0 {
+        target-path = "/emu68/unicam";
+        __overlay__ {
+            type = <2>;
+            mode = <0x22>;
+            bpp = <16>;
+            full-size = <0x02d00240>;
+            size = <0x02d00240>;
+            offset = <0>;
+            status = "okay";
+        };
+    };
+};
