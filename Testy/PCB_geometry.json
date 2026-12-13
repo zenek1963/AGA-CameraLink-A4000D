@@ -1,0 +1,13 @@
+{
+  "pcb_layers": 4,
+  "footprints": 107,
+  "tracks": 3291,
+  "vias": 548,
+  "on_board_CSI_F_Cu_length_mm": {
+    "CAM_D0_N": 12.566932,
+    "CAM_D0_P": 12.567031,
+    "CAM_CLK_N": 13.509268,
+    "CAM_CLK_P": 13.509367
+  },
+  "CSI_vias": 0
+}

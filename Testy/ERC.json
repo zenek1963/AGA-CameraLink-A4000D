@@ -1,0 +1,61 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-13T17:54:40",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/cb4cbb1b-338e-5acb-ab08-d062567d9db1",
+            "violations": []
+        },
+        {
+            "path": "/01_Slot_AGA/",
+            "uuid_path": "/cb4cbb1b-338e-5acb-ab08-d062567d9db1/860db4a7-122d-5951-a7d1-cb993720443c",
+            "violations": []
+        },
+        {
+            "path": "/02_MAX10/",
+            "uuid_path": "/cb4cbb1b-338e-5acb-ab08-d062567d9db1/07f0f802-0da6-50ca-a3e6-b5aa748c95a3",
+            "violations": []
+        },
+        {
+            "path": "/03_SDRAM/",
+            "uuid_path": "/cb4cbb1b-338e-5acb-ab08-d062567d9db1/710168bc-1516-5fa6-9afa-37cb6e08897f",
+            "violations": []
+        },
+        {
+            "path": "/04_CSI2/",
+            "uuid_path": "/cb4cbb1b-338e-5acb-ab08-d062567d9db1/5b98e8a1-3fdf-5acc-a0a9-076f19292140",
+            "violations": []
+        },
+        {
+            "path": "/05_Power/",
+            "uuid_path": "/cb4cbb1b-338e-5acb-ab08-d062567d9db1/4d3630b8-b007-5789-9db0-654a882c1c0d",
+            "violations": []
+        }
+    ],
+    "source": "AGA_CameraLink_A4000D_E01.kicad_sch"
+}

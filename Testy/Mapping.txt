@@ -1,0 +1,1 @@
+PASS: 87 unique QSF ports and package locations cross-checked against the electrical netlist. Slot CSV cross-checked at both sides of each 5 V input buffer. D0 +/- and CLK +/- cross-checked to Toshiba balls. The Pi 3V3 sense net has only two component references (J3 and R15).

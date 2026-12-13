@@ -1,0 +1,1 @@
+PASS: overlay compiled and applied to a miniature device tree. Verified type, mode, bpp, dimensions, offset, status, and retention of an upstream default. No hardware run.

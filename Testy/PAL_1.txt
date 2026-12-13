@@ -1,0 +1,5 @@
+PASS PAL lace=1: 414720 pixels at Toshiba parallel pins, 576 lines, 29 I2C writes
+- sim/tb_camera.sv:51: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 118ms; walltime 21.163 s; speed 5.600 ms/s
+- Verilator: cpu 21.150 s on 1 threads; alloced 73 MB

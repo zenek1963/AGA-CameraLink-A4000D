@@ -1,0 +1,2 @@
+PASS SDRAM initialization, refresh under load, 64 write/read pairs, all banks and burst lengths 8..64
+sim/tb_sdram_stream.sv:105: $finish called at 257381700 (1ps)

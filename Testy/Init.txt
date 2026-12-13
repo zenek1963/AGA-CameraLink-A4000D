@@ -1,0 +1,2 @@
+PASS: NACK, hardware reset/retry, all 29 writes checked byte by byte, Pi power-loss inhibit
+sim/tb_init.sv:51: $finish called at 410415000 (1ps)
