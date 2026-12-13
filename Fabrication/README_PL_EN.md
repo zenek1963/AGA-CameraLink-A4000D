@@ -1,0 +1,7 @@
+# E01 · pliki do przeglądu technologicznego / fabrication review
+
+Archiwum zawiera cztery warstwy miedzi, maskę, pastę i opis obu stron, obrys Edge.Cuts, osobne wiercenia metalizowane i niemetalizowane oraz Gerber Job. Laminat ma grubość nominalną 1,60 mm. Wszystkie przelotki są przelotowe. Najmniejsza przelotka ma średnicę pola 0,40 mm i otwór 0,20 mm. Najwęższe odcinki sygnałowe mają 0,125 mm; lokalny odstęp w wyprowadzeniach U3 wynosi 0,10 mm.
+
+Producent powinien zatwierdzić palce stykowe z wykończeniem do złącza krawędziowego, fazowanie i tolerancje obrysu. J1 i J2 są częścią obrysu PCB. Dla par CSI na F.Cu przyjęto ścieżki 0,15 mm i nominalny odstęp 0,175 mm w sprzężonych odcinkach nad masą In1. Odcinki rozplotu przy obydwu obudowach mają inną geometrię. Zatwierdź 100 Ω różnicowo dla rzeczywistego stackupu, grubości miedzi i soldermaski. Uzyskaj raport kompilacji FPGA przed zamówieniem.
+
+The ZIP contains review artwork for a 4-layer, nominally 1.60 mm prototype with standard through vias. Confirm 0.125 mm traces, local 0.10 mm copper clearance, 0.40/0.20 mm vias, gold-finger finishing, edge tolerances and bevel with the chosen fabricator. F.Cu CSI pairs have 0.15 mm conductors and a nominal 0.175 mm edge gap in their coupled portions over In1 GND. Approve differential impedance for the real stackup. The artwork has passed KiCad DRC; hardware validation and FPGA timing are pending.
