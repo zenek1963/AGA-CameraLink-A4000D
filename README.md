@@ -27,7 +27,7 @@ KiCad 10.0.8 zgłosił **0 problemów ERC, 0 naruszeń DRC, 0 niepołączonych p
 
 Do zamknięcia prototypu pozostają Fitter i TimeQuest w Quartusie, potwierdzenie profilu rejestrów i przypisania bitów równoległych na TC358748XBG, pomiar zasilania oraz odbiór pasów i rzeczywistej AGA na Pi 3A+. Pierwsze uruchomienie obejmuje również test HiRes Interlace, kilku zimnych startów i przejść między ekranem RTG i natywnym. Dołączony plik DTBO konfiguruje Pi. Wsad SOF/POF trzeba zbudować dla FPGA.
 
-W pozycji U2 przewidziano **MT48LC4M16A2P-75:G, 54 piny, 8 MiB SDR SDRAM**. Pamięć ze zdjęcia opisana „4LC4M16R6 / TG -5” jest 50-pinową EDO DRAM i wymaga innego kontrolera i footprintu.
+W pozycji U2 przewidziano **MT48LC4M16A2P-75:G, 54 piny, 8 MiB SDR SDRAM**.
 
 [Próba stanowiskowa PL/EN](Dokumentacja/Uruchomienie_PL_EN.md) · [Konfiguracja Emu68 PL/EN](Emu68/README_PL_EN.md) · [Budowa i testy FPGA PL/EN](FPGA/Quartus/README_PL_EN.md)
 
